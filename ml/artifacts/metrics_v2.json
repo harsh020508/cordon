@@ -1,0 +1,127 @@
+{
+  "dataset": {
+    "source_file": "Phishing_Email.csv",
+    "sha256": "18ef4fff1acb8986f0ab01e83ede6025420c829656af5a377560fce17e153b97",
+    "raw_rows": 18650,
+    "missing_text": 16,
+    "unknown_labels": 0,
+    "duplicates_removed": 585,
+    "clean_rows": 17500,
+    "class_distribution": {
+      "legitimate": 10973,
+      "phishing": 6527
+    }
+  },
+  "split": {
+    "train_rows": 14000,
+    "test_rows": 3500,
+    "seed": 42
+  },
+  "baseline_majority_class": {
+    "accuracy": 0.6271,
+    "precision_phishing": 0.0,
+    "recall_phishing": 0.0,
+    "f1_phishing": 0.0,
+    "confusion_matrix": [
+      [
+        2195,
+        0
+      ],
+      [
+        1305,
+        0
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "legitimate",
+      "phishing"
+    ],
+    "per_class": {
+      "legitimate": {
+        "precision": 0.6271,
+        "recall": 1.0,
+        "f1": 0.7709,
+        "support": 2195
+      },
+      "phishing": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1305
+      }
+    }
+  },
+  "logistic_regression": {
+    "accuracy": 0.986,
+    "precision_phishing": 0.9883,
+    "recall_phishing": 0.9739,
+    "f1_phishing": 0.9811,
+    "confusion_matrix": [
+      [
+        2180,
+        15
+      ],
+      [
+        34,
+        1271
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "legitimate",
+      "phishing"
+    ],
+    "per_class": {
+      "legitimate": {
+        "precision": 0.9846,
+        "recall": 0.9932,
+        "f1": 0.9889,
+        "support": 2195
+      },
+      "phishing": {
+        "precision": 0.9883,
+        "recall": 0.9739,
+        "f1": 0.9811,
+        "support": 1305
+      }
+    }
+  },
+  "random_forest": {
+    "accuracy": 0.9657,
+    "precision_phishing": 0.9684,
+    "recall_phishing": 0.9387,
+    "f1_phishing": 0.9533,
+    "confusion_matrix": [
+      [
+        2155,
+        40
+      ],
+      [
+        80,
+        1225
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "legitimate",
+      "phishing"
+    ],
+    "per_class": {
+      "legitimate": {
+        "precision": 0.9642,
+        "recall": 0.9818,
+        "f1": 0.9729,
+        "support": 2195
+      },
+      "phishing": {
+        "precision": 0.9684,
+        "recall": 0.9387,
+        "f1": 0.9533,
+        "support": 1305
+      }
+    }
+  },
+  "artifacts": {
+    "logistic_regression": "phishing_model_v1.joblib",
+    "random_forest": "phishing_rf_v2.joblib"
+  },
+  "trained_at": "2026-12-25T06:07:18.475307+00:00"
+}

@@ -1,0 +1,39 @@
+services:
+  - type: web
+    name: cordon-api
+    env: python
+    region: oregon
+    plan: standard
+    rootDir: backend
+    buildCommand: "pip install --no-cache-dir -r requirements.txt && python -m alembic upgrade head && python -m app.seed"
+    startCommand: "uvicorn app.main:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: FRONTEND_ORIGINS
+        value: https://frontend-lucky21.vercel.app,https://frontend-sable-xi-73.vercel.app
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: ENVIRONMENT
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: SEED_ADMIN_EMAIL
+        value: admin@cordon.example
+      - key: SEED_ADMIN_PASSWORD
+        generateValue: true
+      - key: MODEL_ARTIFACT
+        value: ../ml/artifacts/phishing_model_v1.joblib
+      - key: RF_MODEL_ARTIFACT
+        value: ../ml/artifacts/phishing_rf_v2.joblib
+      - key: METRICS_REPORT
+        value: ../ml/artifacts/metrics_v2.json
+      - key: RATE_LIMIT_AUTH
+        value: 60/minute
+      - key: RATE_LIMIT_ANALYSIS
+        value: 120/minute
+      - key: MAX_BODY_BYTES
+        value: "1048576"
+      - key: SESSION_HOURS
+        value: "24"
+    healthCheckPath: /api/v1/health

@@ -1,0 +1,398 @@
+{
+  "languages": {
+    "en": {
+      "name": "English",
+      "voice_count": 10,
+      "total_count": 10,
+      "available": true
+    },
+    "hi": {
+      "name": "Hindi",
+      "voice_count": 10,
+      "total_count": 10,
+      "available": true
+    },
+    "mr": {
+      "name": "Marathi",
+      "voice_count": 10,
+      "total_count": 10,
+      "available": true
+    },
+    "bn": {
+      "name": "Bengali",
+      "voice_count": 0,
+      "total_count": 0,
+      "available": false
+    },
+    "ta": {
+      "name": "Tamil",
+      "voice_count": 0,
+      "total_count": 0,
+      "available": false
+    },
+    "te": {
+      "name": "Telugu",
+      "voice_count": 0,
+      "total_count": 0,
+      "available": false
+    },
+    "kn": {
+      "name": "Kannada",
+      "voice_count": 0,
+      "total_count": 0,
+      "available": false
+    },
+    "ml": {
+      "name": "Malayalam",
+      "voice_count": 0,
+      "total_count": 0,
+      "available": false
+    },
+    "gu": {
+      "name": "Gujarati",
+      "voice_count": 0,
+      "total_count": 0,
+      "available": false
+    },
+    "pa": {
+      "name": "Punjabi",
+      "voice_count": 0,
+      "total_count": 0,
+      "available": false
+    },
+    "es": {
+      "name": "Spanish",
+      "voice_count": 0,
+      "total_count": 0,
+      "available": false
+    },
+    "fr": {
+      "name": "French",
+      "voice_count": 0,
+      "total_count": 0,
+      "available": false
+    },
+    "de": {
+      "name": "German",
+      "voice_count": 0,
+      "total_count": 0,
+      "available": false
+    },
+    "ar": {
+      "name": "Arabic",
+      "voice_count": 0,
+      "total_count": 0,
+      "available": false
+    },
+    "ja": {
+      "name": "Japanese",
+      "voice_count": 0,
+      "total_count": 0,
+      "available": false
+    },
+    "zh": {
+      "name": "Chinese",
+      "voice_count": 0,
+      "total_count": 0,
+      "available": false
+    },
+    "pt": {
+      "name": "Portuguese",
+      "voice_count": 0,
+      "total_count": 0,
+      "available": false
+    }
+  },
+  "cases": {
+    "voice-bank-security-call": {
+      "en": {
+        "media_url": "/media/deepfake/audio/en/voice-bank-security-call.mp3",
+        "audio_url": "/media/deepfake/audio/en/voice-bank-security-call.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/en/voice-bank-security-call.vtt",
+        "voice_id": "en-US-ChristopherNeural",
+        "acoustic_profile": "call_center",
+        "duration_seconds": 20.22,
+        "audio_bytes": 243610
+      },
+      "hi": {
+        "media_url": "/media/deepfake/audio/hi/voice-bank-security-call.mp3",
+        "audio_url": "/media/deepfake/audio/hi/voice-bank-security-call.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/hi/voice-bank-security-call.vtt",
+        "voice_id": "hi-IN-MadhurNeural",
+        "acoustic_profile": "call_center",
+        "duration_seconds": 25.86,
+        "audio_bytes": 311006
+      },
+      "mr": {
+        "media_url": "/media/deepfake/audio/mr/voice-bank-security-call.mp3",
+        "audio_url": "/media/deepfake/audio/mr/voice-bank-security-call.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/mr/voice-bank-security-call.vtt",
+        "voice_id": "mr-IN-ManoharNeural",
+        "acoustic_profile": "call_center",
+        "duration_seconds": 23.97,
+        "audio_bytes": 288436
+      }
+    },
+    "voice-clone-ceo-urgent-wire": {
+      "en": {
+        "media_url": "/media/deepfake/audio/en/voice-clone-ceo-urgent-wire.mp3",
+        "audio_url": "/media/deepfake/audio/en/voice-clone-ceo-urgent-wire.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/en/voice-clone-ceo-urgent-wire.vtt",
+        "voice_id": "en-US-AvaMultilingualNeural",
+        "acoustic_profile": "mobile_urgent",
+        "duration_seconds": 16.54,
+        "audio_bytes": 199411
+      },
+      "hi": {
+        "media_url": "/media/deepfake/audio/hi/voice-clone-ceo-urgent-wire.mp3",
+        "audio_url": "/media/deepfake/audio/hi/voice-clone-ceo-urgent-wire.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/hi/voice-clone-ceo-urgent-wire.vtt",
+        "voice_id": "hi-IN-SwaraNeural",
+        "acoustic_profile": "mobile_urgent",
+        "duration_seconds": 24.06,
+        "audio_bytes": 289690
+      },
+      "mr": {
+        "media_url": "/media/deepfake/audio/mr/voice-clone-ceo-urgent-wire.mp3",
+        "audio_url": "/media/deepfake/audio/mr/voice-clone-ceo-urgent-wire.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/mr/voice-clone-ceo-urgent-wire.vtt",
+        "voice_id": "mr-IN-AarohiNeural",
+        "acoustic_profile": "mobile_urgent",
+        "duration_seconds": 23.92,
+        "audio_bytes": 287809
+      }
+    },
+    "voice-tech-support-call": {
+      "en": {
+        "media_url": "/media/deepfake/audio/en/voice-tech-support-call.mp3",
+        "audio_url": "/media/deepfake/audio/en/voice-tech-support-call.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/en/voice-tech-support-call.vtt",
+        "voice_id": "en-US-AndrewMultilingualNeural",
+        "acoustic_profile": "call_center",
+        "duration_seconds": 17.74,
+        "audio_bytes": 213517
+      },
+      "hi": {
+        "media_url": "/media/deepfake/audio/hi/voice-tech-support-call.mp3",
+        "audio_url": "/media/deepfake/audio/hi/voice-tech-support-call.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/hi/voice-tech-support-call.vtt",
+        "voice_id": "hi-IN-MadhurNeural",
+        "acoustic_profile": "call_center",
+        "duration_seconds": 26.69,
+        "audio_bytes": 321037
+      },
+      "mr": {
+        "media_url": "/media/deepfake/audio/mr/voice-tech-support-call.mp3",
+        "audio_url": "/media/deepfake/audio/mr/voice-tech-support-call.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/mr/voice-tech-support-call.vtt",
+        "voice_id": "mr-IN-ManoharNeural",
+        "acoustic_profile": "call_center",
+        "duration_seconds": 25.3,
+        "audio_bytes": 304423
+      }
+    },
+    "voice-clone-family-emergency": {
+      "en": {
+        "media_url": "/media/deepfake/audio/en/voice-clone-family-emergency.mp3",
+        "audio_url": "/media/deepfake/audio/en/voice-clone-family-emergency.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/en/voice-clone-family-emergency.vtt",
+        "voice_id": "en-US-BrianMultilingualNeural",
+        "acoustic_profile": "mobile_urgent",
+        "duration_seconds": 17.04,
+        "audio_bytes": 205367
+      },
+      "hi": {
+        "media_url": "/media/deepfake/audio/hi/voice-clone-family-emergency.mp3",
+        "audio_url": "/media/deepfake/audio/hi/voice-clone-family-emergency.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/hi/voice-clone-family-emergency.vtt",
+        "voice_id": "hi-IN-MadhurNeural",
+        "acoustic_profile": "mobile_urgent",
+        "duration_seconds": 23.83,
+        "audio_bytes": 286869
+      },
+      "mr": {
+        "media_url": "/media/deepfake/audio/mr/voice-clone-family-emergency.mp3",
+        "audio_url": "/media/deepfake/audio/mr/voice-clone-family-emergency.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/mr/voice-clone-family-emergency.vtt",
+        "voice_id": "mr-IN-ManoharNeural",
+        "acoustic_profile": "mobile_urgent",
+        "duration_seconds": 23.83,
+        "audio_bytes": 286869
+      }
+    },
+    "voice-hr-recruitment-call": {
+      "en": {
+        "media_url": "/media/deepfake/audio/en/voice-hr-recruitment-call.mp3",
+        "audio_url": "/media/deepfake/audio/en/voice-hr-recruitment-call.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/en/voice-hr-recruitment-call.vtt",
+        "voice_id": "en-IN-NeerjaExpressiveNeural",
+        "acoustic_profile": "clean_office",
+        "duration_seconds": 22.39,
+        "audio_bytes": 269628
+      },
+      "hi": {
+        "media_url": "/media/deepfake/audio/hi/voice-hr-recruitment-call.mp3",
+        "audio_url": "/media/deepfake/audio/hi/voice-hr-recruitment-call.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/hi/voice-hr-recruitment-call.vtt",
+        "voice_id": "hi-IN-SwaraNeural",
+        "acoustic_profile": "clean_office",
+        "duration_seconds": 25.48,
+        "audio_bytes": 306618
+      },
+      "mr": {
+        "media_url": "/media/deepfake/audio/mr/voice-hr-recruitment-call.mp3",
+        "audio_url": "/media/deepfake/audio/mr/voice-hr-recruitment-call.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/mr/voice-hr-recruitment-call.vtt",
+        "voice_id": "mr-IN-AarohiNeural",
+        "acoustic_profile": "clean_office",
+        "duration_seconds": 24.65,
+        "audio_bytes": 296587
+      }
+    },
+    "voice-vendor-payment-change": {
+      "en": {
+        "media_url": "/media/deepfake/audio/en/voice-vendor-payment-change.mp3",
+        "audio_url": "/media/deepfake/audio/en/voice-vendor-payment-change.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/en/voice-vendor-payment-change.vtt",
+        "voice_id": "en-US-EricNeural",
+        "acoustic_profile": "clean_office",
+        "duration_seconds": 21.19,
+        "audio_bytes": 255209
+      },
+      "hi": {
+        "media_url": "/media/deepfake/audio/hi/voice-vendor-payment-change.mp3",
+        "audio_url": "/media/deepfake/audio/hi/voice-vendor-payment-change.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/hi/voice-vendor-payment-change.vtt",
+        "voice_id": "hi-IN-MadhurNeural",
+        "acoustic_profile": "clean_office",
+        "duration_seconds": 26.72,
+        "audio_bytes": 321664
+      },
+      "mr": {
+        "media_url": "/media/deepfake/audio/mr/voice-vendor-payment-change.mp3",
+        "audio_url": "/media/deepfake/audio/mr/voice-vendor-payment-change.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/mr/voice-vendor-payment-change.vtt",
+        "voice_id": "mr-IN-ManoharNeural",
+        "acoustic_profile": "clean_office",
+        "duration_seconds": 25.71,
+        "audio_bytes": 309439
+      }
+    },
+    "voice-tax-enforcement-call": {
+      "en": {
+        "media_url": "/media/deepfake/audio/en/voice-tax-enforcement-call.mp3",
+        "audio_url": "/media/deepfake/audio/en/voice-tax-enforcement-call.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/en/voice-tax-enforcement-call.vtt",
+        "voice_id": "en-GB-OliverNeural",
+        "acoustic_profile": "call_center",
+        "duration_seconds": 20.0,
+        "audio_bytes": 240789
+      },
+      "hi": {
+        "media_url": "/media/deepfake/audio/hi/voice-tax-enforcement-call.mp3",
+        "audio_url": "/media/deepfake/audio/hi/voice-tax-enforcement-call.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/hi/voice-tax-enforcement-call.vtt",
+        "voice_id": "hi-IN-MadhurNeural",
+        "acoustic_profile": "call_center",
+        "duration_seconds": 25.81,
+        "audio_bytes": 310693
+      },
+      "mr": {
+        "media_url": "/media/deepfake/audio/mr/voice-tax-enforcement-call.mp3",
+        "audio_url": "/media/deepfake/audio/mr/voice-tax-enforcement-call.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/mr/voice-tax-enforcement-call.vtt",
+        "voice_id": "mr-IN-ManoharNeural",
+        "acoustic_profile": "call_center",
+        "duration_seconds": 24.29,
+        "audio_bytes": 292198
+      }
+    },
+    "voice-mfa-fatigue-it-call": {
+      "en": {
+        "media_url": "/media/deepfake/audio/en/voice-mfa-fatigue-it-call.mp3",
+        "audio_url": "/media/deepfake/audio/en/voice-mfa-fatigue-it-call.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/en/voice-mfa-fatigue-it-call.vtt",
+        "voice_id": "en-US-EmmaMultilingualNeural",
+        "acoustic_profile": "clean_office",
+        "duration_seconds": 16.07,
+        "audio_bytes": 193769
+      },
+      "hi": {
+        "media_url": "/media/deepfake/audio/hi/voice-mfa-fatigue-it-call.mp3",
+        "audio_url": "/media/deepfake/audio/hi/voice-mfa-fatigue-it-call.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/hi/voice-mfa-fatigue-it-call.vtt",
+        "voice_id": "hi-IN-SwaraNeural",
+        "acoustic_profile": "clean_office",
+        "duration_seconds": 23.17,
+        "audio_bytes": 279032
+      },
+      "mr": {
+        "media_url": "/media/deepfake/audio/mr/voice-mfa-fatigue-it-call.mp3",
+        "audio_url": "/media/deepfake/audio/mr/voice-mfa-fatigue-it-call.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/mr/voice-mfa-fatigue-it-call.vtt",
+        "voice_id": "mr-IN-AarohiNeural",
+        "acoustic_profile": "clean_office",
+        "duration_seconds": 22.39,
+        "audio_bytes": 269628
+      }
+    },
+    "voice-delivery-fee-voicemail": {
+      "en": {
+        "media_url": "/media/deepfake/audio/en/voice-delivery-fee-voicemail.mp3",
+        "audio_url": "/media/deepfake/audio/en/voice-delivery-fee-voicemail.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/en/voice-delivery-fee-voicemail.vtt",
+        "voice_id": "en-US-AriaNeural",
+        "acoustic_profile": "voicemail",
+        "duration_seconds": 20.39,
+        "audio_bytes": 245491
+      },
+      "hi": {
+        "media_url": "/media/deepfake/audio/hi/voice-delivery-fee-voicemail.mp3",
+        "audio_url": "/media/deepfake/audio/hi/voice-delivery-fee-voicemail.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/hi/voice-delivery-fee-voicemail.vtt",
+        "voice_id": "hi-IN-SwaraNeural",
+        "acoustic_profile": "voicemail",
+        "duration_seconds": 24.96,
+        "audio_bytes": 300348
+      },
+      "mr": {
+        "media_url": "/media/deepfake/audio/mr/voice-delivery-fee-voicemail.mp3",
+        "audio_url": "/media/deepfake/audio/mr/voice-delivery-fee-voicemail.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/mr/voice-delivery-fee-voicemail.vtt",
+        "voice_id": "mr-IN-AarohiNeural",
+        "acoustic_profile": "voicemail",
+        "duration_seconds": 23.9,
+        "audio_bytes": 287496
+      }
+    },
+    "voice-utility-cutoff-call": {
+      "en": {
+        "media_url": "/media/deepfake/audio/en/voice-utility-cutoff-call.mp3",
+        "audio_url": "/media/deepfake/audio/en/voice-utility-cutoff-call.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/en/voice-utility-cutoff-call.vtt",
+        "voice_id": "en-IN-NeerjaNeural",
+        "acoustic_profile": "call_center",
+        "duration_seconds": 23.0,
+        "audio_bytes": 276838
+      },
+      "hi": {
+        "media_url": "/media/deepfake/audio/hi/voice-utility-cutoff-call.mp3",
+        "audio_url": "/media/deepfake/audio/hi/voice-utility-cutoff-call.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/hi/voice-utility-cutoff-call.vtt",
+        "voice_id": "hi-IN-SwaraNeural",
+        "acoustic_profile": "call_center",
+        "duration_seconds": 24.33,
+        "audio_bytes": 292825
+      },
+      "mr": {
+        "media_url": "/media/deepfake/audio/mr/voice-utility-cutoff-call.mp3",
+        "audio_url": "/media/deepfake/audio/mr/voice-utility-cutoff-call.mp3",
+        "subtitle_url": "/media/deepfake/subtitles/mr/voice-utility-cutoff-call.vtt",
+        "voice_id": "mr-IN-AarohiNeural",
+        "acoustic_profile": "call_center",
+        "duration_seconds": 22.9,
+        "audio_bytes": 275584
+      }
+    }
+  }
+}
