@@ -1,0 +1,15 @@
+.env
+*.db
+*.db-journal
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+node_modules/
+frontend/dist/
+ml/data/
+backend/storage/
+ml/artifacts/versions/
+*.log
+*.tsbuildinfo
+.DS_Store

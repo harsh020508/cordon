@@ -1,0 +1,7 @@
+{
+  "mean_length": 3092.11,
+  "p95_length": 6319.9,
+  "vocabulary_size": 50000,
+  "positive_rate": 0.373,
+  "train_rows": 14000
+}

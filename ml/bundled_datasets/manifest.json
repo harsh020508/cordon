@@ -1,0 +1,30 @@
+{
+  "phishing_text": {
+    "file": "phishing_text.csv.gz",
+    "rows": 6000,
+    "raw_bytes": 4904641,
+    "gz_bytes": 1977373,
+    "sha256": "a92ba2be53c93b9a28ed895c077d668c9904e2dbee265b6ef8768e9faf39a9a6"
+  },
+  "malicious_url": {
+    "file": "malicious_url.csv.gz",
+    "rows": 120000,
+    "raw_bytes": 6898168,
+    "gz_bytes": 2986234,
+    "sha256": "4a43c3373f9765372bd7e5f840017e7166dac274cf85f71a2f2a6b83ced0a221"
+  },
+  "network_flow": {
+    "file": "network_flow.csv.gz",
+    "rows": 148517,
+    "raw_bytes": 14747260,
+    "gz_bytes": 1977716,
+    "sha256": "0ed9015f849045840b0b154410265d4fd7b4bd182a82fa0d1945178f5b44d4fb"
+  },
+  "malware_static": {
+    "file": "malware_static.csv.gz",
+    "rows": 1156,
+    "raw_bytes": 177202,
+    "gz_bytes": 52651,
+    "sha256": "0a483bc2bedc38e37e8e6e2692c45d83d5660bf13dd087a52eb47cfda9db8b2e"
+  }
+}
